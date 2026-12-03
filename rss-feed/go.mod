@@ -4,13 +4,13 @@ go 1.27.0
 
 require (
 	github.com/gofiber/fiber/v3 v3.7.0
-	github.com/gofiber/template/mustache/v3 v3.1.7
+	github.com/gofiber/template/mustache/v3 v3.1.8
 )
 
 require (
 	github.com/cbroglie/mustache v1.4.2 // indirect
 	github.com/gofiber/schema v1.11.1 // indirect
-	github.com/gofiber/template/v2 v2.1.7 // indirect
+	github.com/gofiber/template/v2 v2.1.8 // indirect
 	github.com/gofiber/utils/v2 v2.6.6 // indirect
 	github.com/google/uuid v1.6.0 // indirect
 	github.com/klauspost/compress v1.20.5 // indirect
