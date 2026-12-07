@@ -1,5 +1,5 @@
-github.com/apitally/apitally-go v1.0.0 h1:NY8bPhyBLBcjqREr11Dk2YFrXJxD/zxMuVxYWeUSwqo=
-github.com/apitally/apitally-go v1.0.0/go.mod h1:xp4i/u7PVBY/a2AhjMlJIRS2BRHgE3VtfU7s6QNJ5BA=
+github.com/apitally/apitally-go v1.0.1 h1:eE/HZqEQaqtXWDaYTceFBzIreP+8iLa9V++JHq5HZ14=
+github.com/apitally/apitally-go v1.0.1/go.mod h1:xp4i/u7PVBY/a2AhjMlJIRS2BRHgE3VtfU7s6QNJ5BA=
 github.com/apitally/apitally-go/fiber-v3 v1.0.0 h1:yYonKeFLTkoK+rGn3/DSceVGI2wXWFREa7mtZi95pek=
 github.com/apitally/apitally-go/fiber-v3 v1.0.0/go.mod h1:SpQY7bHv5nScvauLlUhYWyckCXnKX4C+ngSJCil3K+A=
 github.com/cespare/xxhash/v2 v2.3.0 h1:UL815xU9SqsFlibzuggzjXhog7bL6oX9BbNZnL2UFvs=
