@@ -3,7 +3,7 @@ module monitoring-with-apitally
 go 1.27.0
 
 require (
-	github.com/apitally/apitally-go/fiber-v3 v1.0.0
+	github.com/apitally/apitally-go/fiber-v3 v1.0.1
 	github.com/go-playground/validator/v10 v10.30.6
 	github.com/gofiber/fiber/v3 v3.7.0
 )
