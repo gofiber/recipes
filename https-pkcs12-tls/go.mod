@@ -4,7 +4,7 @@ go 1.27.0
 
 require (
 	github.com/gofiber/fiber/v3 v3.7.0
-	golang.org/x/crypto v0.59.0
+	golang.org/x/crypto v0.60.0
 )
 
 require (
