@@ -5,7 +5,7 @@ go 1.27.0
 require github.com/gofiber/fiber/v3 v3.7.0
 
 require (
-	github.com/gofiber/schema v1.11.1 // indirect
+	github.com/gofiber/schema v1.11.2 // indirect
 	github.com/gofiber/utils/v2 v2.6.6 // indirect
 	github.com/google/uuid v1.6.0 // indirect
 	github.com/klauspost/compress v1.20.5 // indirect
