@@ -20,8 +20,8 @@ github.com/gofiber/contrib/v3/monitor v1.2.9 h1:XQ2shNYCPUAkc3sOvUUaYFJfO8Ig7QV4
 github.com/gofiber/contrib/v3/monitor v1.2.9/go.mod h1:YjVw+piE04omcQ/B9sbWL1dXk2OS+NXXcplH9o60g3o=
 github.com/gofiber/fiber/v3 v3.7.0 h1:aF+GfB7nP9Dd0wVsv6wmr8675v66OGfjSyoDhPmvKEo=
 github.com/gofiber/fiber/v3 v3.7.0/go.mod h1:7dlbpUZ789TJg4q/VfdS1UWDtB6Fl/Smk6ZYZusMpAQ=
-github.com/gofiber/schema v1.11.1 h1:yVcBkGBbOkbDEgBBRQNEWop0uIldWM9hkfwxqHju9sA=
-github.com/gofiber/schema v1.11.1/go.mod h1:I/XJCYksHGxe1zGTGH+v7EKyljGdahwQPlf1Cj0/Fqk=
+github.com/gofiber/schema v1.11.2 h1:NkzTdyXzizYw4Mtn7mfccl6mDvXTgbyN8bA6CDCwsis=
+github.com/gofiber/schema v1.11.2/go.mod h1:I/XJCYksHGxe1zGTGH+v7EKyljGdahwQPlf1Cj0/Fqk=
 github.com/gofiber/template/html/v3 v3.1.2 h1:6ELXpjCmnLoEr6b/242jhodsY/Ip2axDjMBUAPckIE4=
 github.com/gofiber/template/html/v3 v3.1.2/go.mod h1:voaQx8YmzTZ+pBz/pERfViF67rm8L6uCyoXJZMLhcCw=
 github.com/gofiber/template/v2 v2.1.8 h1:BjU8rxwMGKqAL4c4Yj9y4ZLj5kRyTQr0IIMYBr4kfFA=
