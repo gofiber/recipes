@@ -2,7 +2,7 @@ module github.com/gofiber/recipes/angular-ssr
 
 go 1.27.0
 
-require github.com/gofiber/fiber/v3 v3.7.0
+require github.com/gofiber/fiber/v3 v3.7.1-0.20261208234907-af9f7f560acf
 
 require (
 	github.com/gofiber/schema v1.11.2 // indirect
