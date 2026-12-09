@@ -4,9 +4,9 @@ go 1.27.0
 
 require (
 	github.com/aws/aws-sdk-go-v2 v1.49.1
-	github.com/aws/aws-sdk-go-v2/config v1.33.28
-	github.com/aws/aws-sdk-go-v2/credentials v1.21.9
-	github.com/aws/aws-sdk-go-v2/service/sesv2 v1.80.4
+	github.com/aws/aws-sdk-go-v2/config v1.33.29
+	github.com/aws/aws-sdk-go-v2/credentials v1.21.10
+	github.com/aws/aws-sdk-go-v2/service/sesv2 v1.81.0
 	github.com/getsentry/sentry-go v0.50.0
 	github.com/gofiber/fiber/v3 v3.7.0
 	github.com/joho/godotenv v1.5.1
@@ -22,10 +22,10 @@ require (
 	github.com/aws/aws-sdk-go-v2/internal/v4a v1.5.16 // indirect
 	github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding v1.13.28 // indirect
 	github.com/aws/aws-sdk-go-v2/service/internal/presigned-url v1.14.16 // indirect
-	github.com/aws/aws-sdk-go-v2/service/signin v1.14.4 // indirect
-	github.com/aws/aws-sdk-go-v2/service/sso v1.39.9 // indirect
-	github.com/aws/aws-sdk-go-v2/service/ssooidc v1.44.9 // indirect
-	github.com/aws/aws-sdk-go-v2/service/sts v1.55.1 // indirect
+	github.com/aws/aws-sdk-go-v2/service/signin v1.15.0 // indirect
+	github.com/aws/aws-sdk-go-v2/service/sso v1.40.0 // indirect
+	github.com/aws/aws-sdk-go-v2/service/ssooidc v1.45.0 // indirect
+	github.com/aws/aws-sdk-go-v2/service/sts v1.56.0 // indirect
 	github.com/aws/smithy-go v1.29.0 // indirect
 	github.com/gofiber/schema v1.11.2 // indirect
 	github.com/gofiber/utils/v2 v2.6.6 // indirect
