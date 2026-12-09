@@ -4,7 +4,7 @@ go 1.27.0
 
 require (
 	github.com/gofiber/fiber/v3 v3.7.0
-	google.golang.org/grpc v1.85.0
+	google.golang.org/grpc v1.85.1
 	google.golang.org/protobuf v1.36.12
 )
 
