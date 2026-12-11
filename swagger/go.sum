@@ -33,10 +33,10 @@ github.com/go-openapi/testify/enable/yaml/v2 v2.8.1 h1:BIMg/qqur4MXPPHLE3nftDfHd
 github.com/go-openapi/testify/enable/yaml/v2 v2.8.1/go.mod h1:74sM7nseyEwJFZ9yRNI77kCQAM5h8nZ4TmXI86voDHs=
 github.com/go-openapi/testify/v2 v2.8.1 h1:zk3S6KaDY1iQW91vsOJc25Ql1xm5bhPrZKdnL930bRQ=
 github.com/go-openapi/testify/v2 v2.8.1/go.mod h1:4gUN8jC+RqOE2qjW/vDmfyTvl5BCht4qL7oca0odrak=
-github.com/gofiber/contrib/v3/swaggerui v1.0.21 h1:TuJhslHNv/JQzv2PT3wWOUVDozYblS9b+V8mwQzrnps=
-github.com/gofiber/contrib/v3/swaggerui v1.0.21/go.mod h1:byCwLIIq/i9LG+ILOpWcIF5b+TirbuI3xo7+6w/JVd8=
-github.com/gofiber/fiber/v3 v3.7.0 h1:aF+GfB7nP9Dd0wVsv6wmr8675v66OGfjSyoDhPmvKEo=
-github.com/gofiber/fiber/v3 v3.7.0/go.mod h1:7dlbpUZ789TJg4q/VfdS1UWDtB6Fl/Smk6ZYZusMpAQ=
+github.com/gofiber/contrib/v3/swaggerui v1.1.0 h1:cjctyO9JQePOfrhYcix8WG6tqLHyfA4daAA/XkIKq+4=
+github.com/gofiber/contrib/v3/swaggerui v1.1.0/go.mod h1:6YdMiq3De4m39IwjnPlyyAaMTqzC/mzTHMkaxtFWifE=
+github.com/gofiber/fiber/v3 v3.7.1-0.20261208234907-af9f7f560acf h1:1fKSnMvgPEeYlPTF7Ften63MEgsAvbXCF8E651MfiPk=
+github.com/gofiber/fiber/v3 v3.7.1-0.20261208234907-af9f7f560acf/go.mod h1:wE9t8j/VyV0L5BIppHWwEjtnC9FSh76IzUaGBy0/7qk=
 github.com/gofiber/schema v1.11.2 h1:NkzTdyXzizYw4Mtn7mfccl6mDvXTgbyN8bA6CDCwsis=
 github.com/gofiber/schema v1.11.2/go.mod h1:I/XJCYksHGxe1zGTGH+v7EKyljGdahwQPlf1Cj0/Fqk=
 github.com/gofiber/utils/v2 v2.6.6 h1:sQh7xRZSzcq6WG/l311J4GTbeJy0AcSf+9MEo8t6350=

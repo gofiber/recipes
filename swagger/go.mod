@@ -3,8 +3,8 @@ module swagger
 go 1.27.0
 
 require (
-	github.com/gofiber/contrib/v3/swaggerui v1.0.21
-	github.com/gofiber/fiber/v3 v3.7.0
+	github.com/gofiber/contrib/v3/swaggerui v1.1.0
+	github.com/gofiber/fiber/v3 v3.7.1-0.20261208234907-af9f7f560acf
 	github.com/swaggo/swag v1.16.6
 	gorm.io/driver/postgres v1.6.3
 	gorm.io/gorm v1.31.2
