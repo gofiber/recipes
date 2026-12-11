@@ -3,7 +3,7 @@ module main
 go 1.27.0
 
 require (
-	github.com/gofiber/contrib/v3/websocket v1.3.2
+	github.com/gofiber/contrib/v3/websocket v1.3.3
 	github.com/gofiber/fiber/v3 v3.7.0
 )
 
