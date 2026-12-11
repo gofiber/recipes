@@ -18,6 +18,8 @@ description: Using Sqlc to generate Go code from SQL queries.
 $ docker compose up -d
 ```
 > The compose file mounts `./data/postgres/` at `/var/lib/postgresql`. Postgres 18 keeps its data in a versioned subdirectory of that path, and a mount at `/var/lib/postgresql/data` makes the container exit.
+
+Without Docker, any PostgreSQL server works, for example a hosted one. `npx create-db@latest` creates a temporary [Prisma Postgres](https://www.prisma.io/postgres) database without an account and prints its connection string. Skip step 2, pass that connection string to `migrate -database` in step 3, and in step 5 set `DB_HOST`, `DB_PORT`, `DB_USER`, `DB_PASSWORD` and `DB_NAME` to its parts instead of the values of `.env.example`. A server that requires TLS, as hosted databases usually do, also needs `DB_SSLMODE=require`. The default is `disable`, because the container has no TLS.
 #### 2. Wait until Postgres is ready
 The first start takes a few seconds. Check the log, which has to end with the line below:
 ```bash
