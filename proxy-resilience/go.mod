@@ -4,7 +4,7 @@ go 1.27.0
 
 require (
 	github.com/gofiber/contrib/v3/circuitbreaker v1.1.14
-	github.com/gofiber/fiber/v3 v3.7.0
+	github.com/gofiber/fiber/v3 v3.8.0
 )
 
 require (

@@ -3,7 +3,7 @@ module oauth2
 go 1.27.0
 
 require (
-	github.com/gofiber/fiber/v3 v3.7.0
+	github.com/gofiber/fiber/v3 v3.8.0
 	github.com/gofiber/template/html/v3 v3.1.2
 	github.com/joho/godotenv v1.5.1
 	github.com/segmentio/encoding v0.5.4

@@ -3,7 +3,7 @@ module github.com/gofiber/recipes/parsley-app
 go 1.27.0
 
 require (
-	github.com/gofiber/fiber/v3 v3.7.0
+	github.com/gofiber/fiber/v3 v3.8.0
 	github.com/matzefriedrich/parsley v1.7.2
 )
 
