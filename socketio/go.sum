@@ -6,8 +6,8 @@ github.com/gofiber/contrib/v3/socketio v1.3.15 h1:J0GJ7US8zFfO7as08Wo7/meuoNCPYn
 github.com/gofiber/contrib/v3/socketio v1.3.15/go.mod h1:L+jZ8vKpjK/ao+hEd/K5fCduJvkPO6okIJDnt4yQx1A=
 github.com/gofiber/contrib/v3/websocket v1.3.3 h1:5RP3G9Ucw4uNrgFMCxvJO8v17/2qdpTqRA4UW6+oCvI=
 github.com/gofiber/contrib/v3/websocket v1.3.3/go.mod h1:UWyVIft/8J4qT7mqdmnboA23KRlpVMwi9J6T4IU2M2w=
-github.com/gofiber/fiber/v3 v3.7.0 h1:aF+GfB7nP9Dd0wVsv6wmr8675v66OGfjSyoDhPmvKEo=
-github.com/gofiber/fiber/v3 v3.7.0/go.mod h1:7dlbpUZ789TJg4q/VfdS1UWDtB6Fl/Smk6ZYZusMpAQ=
+github.com/gofiber/fiber/v3 v3.8.0 h1:yzYnmhu7/aOzVTjFuVwd5F7zx8Wgbp5oI7iPEIRMq+M=
+github.com/gofiber/fiber/v3 v3.8.0/go.mod h1:JTJy+LkEI+vMWcys5zjLJPyfmgQ4ykVVcPpbMNIg+OY=
 github.com/gofiber/schema v1.11.2 h1:NkzTdyXzizYw4Mtn7mfccl6mDvXTgbyN8bA6CDCwsis=
 github.com/gofiber/schema v1.11.2/go.mod h1:I/XJCYksHGxe1zGTGH+v7EKyljGdahwQPlf1Cj0/Fqk=
 github.com/gofiber/utils/v2 v2.6.6 h1:sQh7xRZSzcq6WG/l311J4GTbeJy0AcSf+9MEo8t6350=
