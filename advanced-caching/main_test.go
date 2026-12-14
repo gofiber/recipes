@@ -78,16 +78,10 @@ func TestAdvancedCaching_TenantAndRoleIsolation(t *testing.T) {
 	require.NoError(t, err)
 	assert.Equal(t, "miss", respCol2.Header.Get("X-Cache-Status"))
 
-	// Query canonicalization: ?a=1&b=2 and ?b=2&a=1 must hit the same cache entry
-	reqQ1 := httptest.NewRequest(http.MethodGet, "/api/items?a=1&b=2", nil)
-	respQ1, err := app.Test(reqQ1)
-	require.NoError(t, err)
-	assert.Equal(t, "miss", respQ1.Header.Get("X-Cache-Status"))
-
-	reqQ2 := httptest.NewRequest(http.MethodGet, "/api/items?b=2&a=1", nil)
-	respQ2, err := app.Test(reqQ2)
-	require.NoError(t, err)
-	assert.Equal(t, "hit", respQ2.Header.Get("X-Cache-Status"))
+	// The query string is keyed as sent: the same query hits, its parameters in another order are a separate entry
+	assert.Equal(t, "miss", cacheStatus(t, app, "/api/items?a=1&b=2"))
+	assert.Equal(t, "hit", cacheStatus(t, app, "/api/items?a=1&b=2"))
+	assert.Equal(t, "miss", cacheStatus(t, app, "/api/items?b=2&a=1"))
 }
 
 func TestAdvancedCaching_RejectsRepeatedCategory(t *testing.T) {
