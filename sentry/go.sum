@@ -6,8 +6,8 @@ github.com/go-errors/errors v1.4.2 h1:J6MZopCL4uSllY1OfXM374weqZFFItUbrImctkmUxI
 github.com/go-errors/errors v1.4.2/go.mod h1:sIVyrIiJhuEF+Pj9Ebtd6P/rEYROXFi3BopGUQ5a5Og=
 github.com/gofiber/contrib/v3/sentry v1.1.21 h1:pk5ocVjtvKXk31IJcof7MOcP4keSPIgXC+7MAjcov58=
 github.com/gofiber/contrib/v3/sentry v1.1.21/go.mod h1:YzXppl2NhNHZKBYaHGf2bfj3jDHJALv9IzzAPfO8Pn8=
-github.com/gofiber/fiber/v3 v3.7.0 h1:aF+GfB7nP9Dd0wVsv6wmr8675v66OGfjSyoDhPmvKEo=
-github.com/gofiber/fiber/v3 v3.7.0/go.mod h1:7dlbpUZ789TJg4q/VfdS1UWDtB6Fl/Smk6ZYZusMpAQ=
+github.com/gofiber/fiber/v3 v3.8.0 h1:yzYnmhu7/aOzVTjFuVwd5F7zx8Wgbp5oI7iPEIRMq+M=
+github.com/gofiber/fiber/v3 v3.8.0/go.mod h1:JTJy+LkEI+vMWcys5zjLJPyfmgQ4ykVVcPpbMNIg+OY=
 github.com/gofiber/schema v1.11.2 h1:NkzTdyXzizYw4Mtn7mfccl6mDvXTgbyN8bA6CDCwsis=
 github.com/gofiber/schema v1.11.2/go.mod h1:I/XJCYksHGxe1zGTGH+v7EKyljGdahwQPlf1Cj0/Fqk=
 github.com/gofiber/utils/v2 v2.6.6 h1:sQh7xRZSzcq6WG/l311J4GTbeJy0AcSf+9MEo8t6350=

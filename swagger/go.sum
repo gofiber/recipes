@@ -39,8 +39,8 @@ github.com/go-openapi/testify/v2 v2.8.2 h1:CD2nIL/Nl3FK4XAxfC2qdZR3mSF+8XalXE4P7
 github.com/go-openapi/testify/v2 v2.8.2/go.mod h1:4gUN8jC+RqOE2qjW/vDmfyTvl5BCht4qL7oca0odrak=
 github.com/gofiber/contrib/v3/swaggerui v1.1.0 h1:cjctyO9JQePOfrhYcix8WG6tqLHyfA4daAA/XkIKq+4=
 github.com/gofiber/contrib/v3/swaggerui v1.1.0/go.mod h1:6YdMiq3De4m39IwjnPlyyAaMTqzC/mzTHMkaxtFWifE=
-github.com/gofiber/fiber/v3 v3.7.1-0.20261208234907-af9f7f560acf h1:1fKSnMvgPEeYlPTF7Ften63MEgsAvbXCF8E651MfiPk=
-github.com/gofiber/fiber/v3 v3.7.1-0.20261208234907-af9f7f560acf/go.mod h1:wE9t8j/VyV0L5BIppHWwEjtnC9FSh76IzUaGBy0/7qk=
+github.com/gofiber/fiber/v3 v3.8.0 h1:yzYnmhu7/aOzVTjFuVwd5F7zx8Wgbp5oI7iPEIRMq+M=
+github.com/gofiber/fiber/v3 v3.8.0/go.mod h1:JTJy+LkEI+vMWcys5zjLJPyfmgQ4ykVVcPpbMNIg+OY=
 github.com/gofiber/schema v1.11.2 h1:NkzTdyXzizYw4Mtn7mfccl6mDvXTgbyN8bA6CDCwsis=
 github.com/gofiber/schema v1.11.2/go.mod h1:I/XJCYksHGxe1zGTGH+v7EKyljGdahwQPlf1Cj0/Fqk=
 github.com/gofiber/utils/v2 v2.6.6 h1:sQh7xRZSzcq6WG/l311J4GTbeJy0AcSf+9MEo8t6350=
