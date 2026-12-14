@@ -2,7 +2,7 @@ module github.com/gofiber/recipes/dynamic-routing
 
 go 1.27.0
 
-require github.com/gofiber/fiber/v3 v3.7.0
+require github.com/gofiber/fiber/v3 v3.8.0
 
 require (
 	github.com/gofiber/schema v1.11.2 // indirect
