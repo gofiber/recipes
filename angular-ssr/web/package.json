@@ -27,7 +27,7 @@
     "@angular/cli": "^22.3.0",
     "@angular/compiler-cli": "^22.3.2",
     "@types/express": "^5.0.1",
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "typescript": "~6.0.2"
   }
 }
