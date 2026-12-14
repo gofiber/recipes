@@ -5,7 +5,7 @@ go 1.27.0
 require (
 	cloud.google.com/go/firestore v1.29.2
 	firebase.google.com/go v3.13.0+incompatible
-	github.com/gofiber/fiber/v3 v3.7.0
+	github.com/gofiber/fiber/v3 v3.8.0
 	github.com/google/uuid v1.6.0
 )
 
