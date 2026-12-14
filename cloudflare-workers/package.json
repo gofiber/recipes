@@ -16,7 +16,7 @@
   },
   "dependencies": {
     "@cloudflare/containers": "^0.3.7",
-    "hono": "^5.0.0"
+    "hono": "^5.0.1"
   },
   "cloudflare": {
     "label": "Containers Starter",
