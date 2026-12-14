@@ -3,7 +3,7 @@ module main
 go 1.27.0
 
 require (
-	github.com/gofiber/fiber/v3 v3.7.0
+	github.com/gofiber/fiber/v3 v3.8.0
 	github.com/gofiber/template/html/v3 v3.1.2
 	golang.org/x/crypto v0.61.0
 )

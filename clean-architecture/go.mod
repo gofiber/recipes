@@ -3,7 +3,7 @@ module clean-architecture
 go 1.27.0
 
 require (
-	github.com/gofiber/fiber/v3 v3.7.0
+	github.com/gofiber/fiber/v3 v3.8.0
 	github.com/pkg/errors v0.9.1
 	go.mongodb.org/mongo-driver v1.17.10
 )
