@@ -52,8 +52,8 @@ func SetupApp(adminKey string) (*fiber.App, *InvalidationRegistry) {
 
 	// 1. Advanced Caching Middleware with KeyHeaders.
 	// HTTP method restrictions (GET/HEAD only), Cache-Control directives (no-cache, no-store),
-	// canonical query sorting (?a=1&b=2 == ?b=2&a=1), and header segment escaping
-	// are handled automatically by middleware/cache out of the box.
+	// query keying (the query string as sent, so ?a=1&b=2 and ?b=2&a=1 are separate entries),
+	// and header segment escaping are handled automatically by middleware/cache out of the box.
 	cacheMiddleware := cache.New(cache.Config{
 		Expiration:  30 * time.Second,
 		CacheHeader: "X-Cache-Status",
