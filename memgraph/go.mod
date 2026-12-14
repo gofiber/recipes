@@ -3,7 +3,7 @@ module memgraph
 go 1.27.0
 
 require (
-	github.com/gofiber/fiber/v3 v3.7.0
+	github.com/gofiber/fiber/v3 v3.8.0
 	github.com/neo4j/neo4j-go-driver/v5 v5.28.7
 )
 
