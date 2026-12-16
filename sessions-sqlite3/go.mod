@@ -4,7 +4,7 @@ go 1.27.0
 
 require (
 	github.com/gofiber/fiber/v3 v3.8.0
-	github.com/gofiber/storage/sqlite3/v2 v2.3.4
+	github.com/gofiber/storage/sqlite3/v2 v2.3.5
 	github.com/gofiber/template/html/v3 v3.1.2
 	github.com/mattn/go-sqlite3 v1.14.55
 )
