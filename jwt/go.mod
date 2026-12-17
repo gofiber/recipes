@@ -3,7 +3,7 @@ module api-fiber-gorm
 go 1.27.0
 
 require (
-	github.com/gofiber/contrib/v3/jwt v1.2.14
+	github.com/gofiber/contrib/v3/jwt v1.2.15
 	github.com/gofiber/fiber/v3 v3.8.0
 	github.com/golang-jwt/jwt/v5 v5.4.0
 	github.com/joho/godotenv v1.5.1
