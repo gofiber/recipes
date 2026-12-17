@@ -16,8 +16,8 @@ github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding v1.13.30 h1:ZrsFSb
 github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding v1.13.30/go.mod h1:ktt5p3cqKhyvojUvP74pJKzVXuuPPbdfyfjgnNJhg74=
 github.com/aws/aws-sdk-go-v2/service/internal/presigned-url v1.14.18 h1:hprvEddInvMTNCdcFetnb5zKeP1Tx2AzsdXfteBOReg=
 github.com/aws/aws-sdk-go-v2/service/internal/presigned-url v1.14.18/go.mod h1:GqOsCPIDQfIZSnY656+lajrIPij8IA4PdDPp8uKHIU8=
-github.com/aws/aws-sdk-go-v2/service/sesv2 v1.82.1 h1:4CZOggxB8ZKj3WNVAL5bAiEUnmPHFMxD8w53KmIoqU8=
-github.com/aws/aws-sdk-go-v2/service/sesv2 v1.82.1/go.mod h1:pMzYyN1Wb3+0iWD85+LQFBpXlHxggl7To65YW3+Axys=
+github.com/aws/aws-sdk-go-v2/service/sesv2 v1.83.0 h1:nd+8XH2I/pyuZWSpDW7RVv07dCFK01C6wRlE2zh3gQY=
+github.com/aws/aws-sdk-go-v2/service/sesv2 v1.83.0/go.mod h1:pMzYyN1Wb3+0iWD85+LQFBpXlHxggl7To65YW3+Axys=
 github.com/aws/aws-sdk-go-v2/service/signin v1.16.1 h1:/g/9RPnfquFOTFiYy82YQ0oIRz/6odCuNKNI0uzNmVY=
 github.com/aws/aws-sdk-go-v2/service/signin v1.16.1/go.mod h1:uttttN4lwn32sUMSMjQA/BS6Ms1ZllxIYDiwE1ZMFjQ=
 github.com/aws/aws-sdk-go-v2/service/sso v1.41.1 h1:raVnFjvX7fjq4gbe9WFUCTCXRTT5RaCPskWNNsGUHyU=
@@ -26,8 +26,8 @@ github.com/aws/aws-sdk-go-v2/service/ssooidc v1.46.1 h1:ABAfq3ZM+rYpEeH5esb51WCu
 github.com/aws/aws-sdk-go-v2/service/ssooidc v1.46.1/go.mod h1:svLNDn4vJmDb4RgHMNQt6OqF8b4bZCHEiy9XEl0dDR8=
 github.com/aws/aws-sdk-go-v2/service/sts v1.57.1 h1:izfHOEOecFsV+0HkLATGP7ulI2r/j1vEqsLq/6eZ7gQ=
 github.com/aws/aws-sdk-go-v2/service/sts v1.57.1/go.mod h1:llGMAyca+59rgRYZymX1/AS0u0J+QvESJCNzdj8fRnA=
-github.com/aws/smithy-go v1.31.0 h1:3UFIb1khhlIxojO6NfH6E8OpPISTXNKYv2aYAGxOW6A=
-github.com/aws/smithy-go v1.31.0/go.mod h1:YE2RhdIuDbA5E5bTdciG9KrW3+TiEONeUWCqxX9i1Fc=
+github.com/aws/smithy-go v1.31.1 h1:sIUY+NOfaIulsVVDgcyhYYfKyh1UqjziNICiLL/k07I=
+github.com/aws/smithy-go v1.31.1/go.mod h1:ETKfyR6YQKD5kMM7NCLBFaL1TuQ+X9hLTHdy8IM7JTg=
 github.com/davecgh/go-spew v1.1.0/go.mod h1:J7Y8YcW2NihsgmVo/mv3lAwl/skON4iLHjSsI+c5H38=
 github.com/davecgh/go-spew v1.1.1/go.mod h1:J7Y8YcW2NihsgmVo/mv3lAwl/skON4iLHjSsI+c5H38=
 github.com/fxamacker/cbor/v2 v2.10.0 h1:HVF3T5vYwLqO81ebPirWEPNv2SMrUMD3HLnKgEr6uWE=
