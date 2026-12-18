@@ -2,8 +2,8 @@ github.com/fasthttp/websocket v1.5.12 h1:e4RGPpWW2HTbL3zV0Y/t7g0ub294LkiuXXUuTOU
 github.com/fasthttp/websocket v1.5.12/go.mod h1:I+liyL7/4moHojiOgUOIKEWm9EIxHqxZChS+aMFltyg=
 github.com/fxamacker/cbor/v2 v2.10.0 h1:HVF3T5vYwLqO81ebPirWEPNv2SMrUMD3HLnKgEr6uWE=
 github.com/fxamacker/cbor/v2 v2.10.0/go.mod h1:uSwlToFuT9BZAKRxxVm3qQC8DR4tlWl7D6pf20iRYH4=
-github.com/gofiber/contrib/v3/socketio v1.3.15 h1:J0GJ7US8zFfO7as08Wo7/meuoNCPYn+gGSpcg6o1sqs=
-github.com/gofiber/contrib/v3/socketio v1.3.15/go.mod h1:L+jZ8vKpjK/ao+hEd/K5fCduJvkPO6okIJDnt4yQx1A=
+github.com/gofiber/contrib/v3/socketio v1.3.16 h1:2SeR7ffCeySziiMVf73flxrkR+DuyYV9w6Cpz4Zq8DM=
+github.com/gofiber/contrib/v3/socketio v1.3.16/go.mod h1:HkErqk4ueJy9PJuLSjrPjkR1hmHl1AQ4p5Wg9f26jRo=
 github.com/gofiber/contrib/v3/websocket v1.3.4 h1:FobB5cKKy5neKsvHvW53hrkdYnMLcMlIZTpzDMwZM4I=
 github.com/gofiber/contrib/v3/websocket v1.3.4/go.mod h1:YTVpPIkjTygq1NL/uKl6Hy2IL2mG1FEbN1Uu2YbVqsI=
 github.com/gofiber/fiber/v3 v3.8.0 h1:yzYnmhu7/aOzVTjFuVwd5F7zx8Wgbp5oI7iPEIRMq+M=
