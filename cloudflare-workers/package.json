@@ -11,7 +11,7 @@
   },
   "devDependencies": {
     "@types/node": "^26.6.12",
-    "typescript": "^7.0.2",
+    "typescript": "^7.1.2",
     "wrangler": "^4.173.1"
   },
   "dependencies": {
