@@ -4,7 +4,7 @@ go 1.27.0
 
 require (
 	github.com/gofiber/fiber/v3 v3.8.0
-	github.com/matzefriedrich/parsley v1.7.2
+	github.com/matzefriedrich/parsley v1.9.1
 )
 
 require (
