@@ -5,7 +5,7 @@ go 1.27.0
 require (
 	github.com/BurntSushi/toml v1.6.0
 	github.com/gofiber/fiber/v3 v3.8.0
-	github.com/gofiber/template/html/v3 v3.1.2
+	github.com/gofiber/template/html/v3 v3.1.3
 	github.com/nicksnyder/go-i18n/v2 v2.7.0
 	golang.org/x/text v0.45.0
 )
