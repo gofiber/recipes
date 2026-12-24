@@ -6,7 +6,7 @@ require (
 	github.com/go-playground/validator/v10 v10.30.6
 	github.com/gofiber/contrib/v3/monitor v1.2.11
 	github.com/gofiber/fiber/v3 v3.8.0
-	github.com/gofiber/template/html/v3 v3.1.2
+	github.com/gofiber/template/html/v3 v3.1.3
 	github.com/joho/godotenv v1.5.1
 	gorm.io/driver/postgres v1.6.3
 	gorm.io/gorm v1.31.2
