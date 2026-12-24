@@ -1,7 +1,7 @@
 github.com/fxamacker/cbor/v2 v2.10.0 h1:HVF3T5vYwLqO81ebPirWEPNv2SMrUMD3HLnKgEr6uWE=
 github.com/fxamacker/cbor/v2 v2.10.0/go.mod h1:uSwlToFuT9BZAKRxxVm3qQC8DR4tlWl7D6pf20iRYH4=
-github.com/gofiber/contrib/v3/circuitbreaker v1.1.15 h1:gPTJW0X8fx7vfXxn9ZFZZxCsOBZrtSwCl6KfF9gIjjo=
-github.com/gofiber/contrib/v3/circuitbreaker v1.1.15/go.mod h1:P2M79ooWtA/RYLO3eWJbHGrKG7oQzoz9SXgPuHwQEYE=
+github.com/gofiber/contrib/v3/circuitbreaker v1.1.16 h1:45NCtPly9nTydMyToPdRhTB/agCVFySdOIT1YEwjhb4=
+github.com/gofiber/contrib/v3/circuitbreaker v1.1.16/go.mod h1:5qIYZQgNwy1oD0PfuM3RQuiP7wN0X8L+wKfSCDuN/R8=
 github.com/gofiber/fiber/v3 v3.8.0 h1:yzYnmhu7/aOzVTjFuVwd5F7zx8Wgbp5oI7iPEIRMq+M=
 github.com/gofiber/fiber/v3 v3.8.0/go.mod h1:JTJy+LkEI+vMWcys5zjLJPyfmgQ4ykVVcPpbMNIg+OY=
 github.com/gofiber/schema v1.11.4 h1:F1a+gCtrIFCKzLPG17fB9Dk8a8Vag5Ub3DSK6Afauf4=
