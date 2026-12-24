@@ -4,7 +4,7 @@ go 1.27.0
 
 require (
 	github.com/gofiber/fiber/v3 v3.8.0
-	github.com/gofiber/template/mustache/v3 v3.1.8
+	github.com/gofiber/template/mustache/v3 v3.1.9
 )
 
 require (
