@@ -254,6 +254,8 @@ func TestMalformedRowsDroppedIndependently(t *testing.T) {
 		 "a":{"bot":"dupe"},"b":{"bot":"y"},"watch_url":""},
 		{"id":"m_3","ladder":"public","status":"running",
 		 "a":{"bot":"x"},"b":{"bot":"y"},"watch_url":"javascript:alert(1)"},
+		{"id":"m_4","ladder":"public","status":"running",
+		 "a":{"bot":"x"},"b":{"bot":"y"},"watch_url":"http://:80/watch"},
 		null
 	]}`
 	liveRows, err := summarizeLive([]byte(live), 10)
@@ -402,8 +404,25 @@ func TestConcurrentCacheMissesCoalesce(t *testing.T) {
 			}()
 		}
 		<-entered
-		// Give every worker time to pile onto the in-flight call.
-		time.Sleep(150 * time.Millisecond)
+		// Wait until every other worker has actually joined the
+		// in-flight call; a fixed sleep cannot prove that, and a late
+		// worker would legitimately retry after a shared failure.
+		deadline := time.Now().Add(5 * time.Second)
+		for {
+			up.mu.Lock()
+			waiters := 0
+			if call, ok := up.inflight["/api/ladder"]; ok {
+				waiters = call.waiters
+			}
+			up.mu.Unlock()
+			if waiters == workers-1 {
+				break
+			}
+			if time.Now().After(deadline) {
+				t.Fatalf("fail=%v: only %d/%d followers joined the in-flight call", fail, waiters, workers-1)
+			}
+			time.Sleep(time.Millisecond)
+		}
 		if got := n.Load(); got != 1 {
 			t.Fatalf("fail=%v: expected 1 upstream call while blocked, got %d", fail, got)
 		}
@@ -497,5 +516,11 @@ func TestCheckRedirectUpgradeAndDowngrade(t *testing.T) {
 	if err := checkRedirect(mk("https://api.battle.training:8443/api/ladder"),
 		[]*http.Request{secure}); err == nil {
 		t.Fatal("port change allowed")
+	}
+	// http origin upgraded to https, then back to http: the downgrade
+	// is against the previous hop, so it must still be refused.
+	if err := checkRedirect(mk("http://api.battle.training/api/ladder"),
+		[]*http.Request{origin, secure}); err == nil {
+		t.Fatal("http->https->http downgrade chain allowed")
 	}
 }

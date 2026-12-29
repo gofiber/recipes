@@ -55,8 +55,10 @@ type upstream struct {
 // each calling the upstream.
 type inflightCall struct {
 	done chan struct{}
-	body []byte
-	err  error
+	// waiters counts followers blocked on done; guarded by upstream.mu.
+	waiters int
+	body    []byte
+	err     error
 }
 
 type cacheEntry struct {
@@ -119,7 +121,11 @@ func checkRedirect(req *http.Request, via []*http.Request) error {
 		(effectivePort(req.URL) != effectivePort(origin) && !upgrade) {
 		return fmt.Errorf("refusing redirect to different host %q", req.URL.Host)
 	}
-	if origin.Scheme == "https" && req.URL.Scheme != "https" {
+	// Compare against the previous hop, not just the origin: an
+	// http -> https -> http chain must not sneak a downgrade past an
+	// http origin.
+	prev := via[len(via)-1].URL
+	if prev.Scheme == "https" && req.URL.Scheme != "https" {
 		return fmt.Errorf("refusing redirect downgrade to %q", req.URL.Scheme)
 	}
 	if req.URL.Scheme != "https" && req.URL.Scheme != "http" {
@@ -168,6 +174,7 @@ func (u *upstream) get(path string, opts fetchOptions) ([]byte, error) {
 		return body, nil
 	}
 	if call, ok := u.inflight[path]; ok {
+		call.waiters++
 		u.mu.Unlock()
 		<-call.done
 		if call.err != nil {
@@ -244,21 +251,21 @@ func (u *upstream) fetch(path string, opts fetchOptions) ([]byte, error) {
 type ladderEntry struct {
 	Rank   int    `json:"rank"`
 	Bot    string `json:"bot"`
-	Rating *int   `json:"rating"`
-	Games  int    `json:"games"`
-	Wins   int    `json:"wins"`
-	Losses int    `json:"losses"`
-	Draws  int    `json:"draws"`
+	Rating *int64 `json:"rating"`
+	Games  int64  `json:"games"`
+	Wins   int64  `json:"wins"`
+	Losses int64  `json:"losses"`
+	Draws  int64  `json:"draws"`
 }
 
 type ladderRow struct {
 	Rank    int     `json:"rank"`
 	Bot     string  `json:"bot"`
-	Rating  *int    `json:"rating"`
-	Games   int     `json:"games"`
-	Wins    int     `json:"wins"`
-	Losses  int     `json:"losses"`
-	Draws   int     `json:"draws"`
+	Rating  *int64  `json:"rating"`
+	Games   int64   `json:"games"`
+	Wins    int64   `json:"wins"`
+	Losses  int64   `json:"losses"`
+	Draws   int64   `json:"draws"`
 	WinRate float64 `json:"win_rate"`
 }
 
@@ -395,7 +402,7 @@ func validWatchURL(raw string) bool {
 		return false
 	}
 	parsed, err := url.Parse(raw)
-	return err == nil && parsed.Host != "" &&
+	return err == nil && parsed.Hostname() != "" &&
 		(parsed.Scheme == "https" || parsed.Scheme == "http")
 }
 
