@@ -16,11 +16,11 @@ This recipe puts a small Fiber service in front of that API:
 - `GET /bots/:name` — the full upstream record for one bot.
 - `GET /live?limit=10` — currently running matches, slimmed down to the two bots and a watch URL.
 
-Ladder and live responses are cached in memory for 30 seconds, so a burst of readers does not hammer the upstream.
+Ladder and live responses are cached in memory for 30 seconds, and concurrent cache misses are coalesced into a single upstream call, so a burst of readers does not hammer the upstream. Only responses that pass schema validation are cached.
 
 ## Why not a generic proxy?
 
-The upstream host and paths are fixed in code. The only user input is a bot name (validated against the ladder's slug format) and a `limit` bounded to `[1, 100]`, so the service cannot be turned into a server-side request forgery (SSRF) proxy for arbitrary addresses. Upstream failures are mapped to `404` (unknown bot) or `502` (anything else) without leaking upstream bodies, responses are size-capped, and the client has a 10-second timeout.
+The upstream host and paths are fixed in code, and redirects to a different host (or an https-to-http downgrade) are refused. The only user input is a bot name (validated against the ladder's slug format) and a `limit` bounded to `[1, 100]`, so the service cannot be turned into a server-side request forgery (SSRF) proxy for arbitrary addresses. Upstream failures are mapped to `404` (unknown bot) or `502` (anything else) without leaking upstream bodies, responses are size-capped, and the client has a 10-second timeout.
 
 ## Prerequisites
 
