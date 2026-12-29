@@ -13,7 +13,7 @@ require (
 
 require (
 	github.com/MicahParks/keyfunc/v2 v2.1.0 // indirect
-	github.com/gofiber/schema v1.11.4 // indirect
+	github.com/gofiber/schema v1.11.5 // indirect
 	github.com/gofiber/utils/v2 v2.7.0 // indirect
 	github.com/google/uuid v1.6.0 // indirect
 	github.com/jackc/pgpassfile v1.0.0 // indirect
