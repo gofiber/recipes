@@ -8,8 +8,8 @@ github.com/gofiber/schema v1.11.5 h1:HhPbIAA17BGANkvOpeEAjcbQCId2mxkx82NMFYVBMFs
 github.com/gofiber/schema v1.11.5/go.mod h1:0BmodTM4V2EGMDwp3O/Ab8GNVYhhLkqb5vV2Mrn2ksw=
 github.com/gofiber/template/mustache/v3 v3.1.9 h1:/FzTmoz5SBgGW1wsIOmfLHKAf4DTncXeBuWFWKQPvtY=
 github.com/gofiber/template/mustache/v3 v3.1.9/go.mod h1:QObxcpFaum2HwEdHz9a7mEW75hN73o1Vbwx8gHZyvgM=
-github.com/gofiber/template/v2 v2.2.1 h1:E4rSRKLRoRJdEAQyoHSDKAlB4dbutHoSqgFTmk/Xr3s=
-github.com/gofiber/template/v2 v2.2.1/go.mod h1:sIfcShcLule82hq5LQXrRj3V8HecHmX1Rhnjz+O4yOQ=
+github.com/gofiber/template/v2 v2.2.2 h1:VOVtM15UA7mPGKAO2GwTrtBDYCKSuKo0JcEG5vBvNlA=
+github.com/gofiber/template/v2 v2.2.2/go.mod h1:st/res2Yqt7NbBaTDfRcvKhJfS72bQNXWFCZONuNuCI=
 github.com/gofiber/utils/v2 v2.7.0 h1:1wvZLDFWL3jtfLPiSqn0n2ALfGDmLB0P9r2CTHSYhtM=
 github.com/gofiber/utils/v2 v2.7.0/go.mod h1:wKmcShCOXz6llY7bzCEFV1D07Zs0pGF4AHdMxJD9hqU=
 github.com/google/uuid v1.6.0 h1:NIvaJDMOsjHA8n1jAhLSgzrAzy1Hgr+hNrb57e+94F0=
