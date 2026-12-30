@@ -4,13 +4,13 @@ go 1.27.0
 
 require (
 	github.com/gofiber/fiber/v3 v3.8.0
-	github.com/gofiber/template/django/v4 v4.0.17
+	github.com/gofiber/template/django/v4 v4.0.18
 )
 
 require (
 	github.com/flosch/pongo2/v6 v6.1.0 // indirect
 	github.com/gofiber/schema v1.11.5 // indirect
-	github.com/gofiber/template/v2 v2.2.1 // indirect
+	github.com/gofiber/template/v2 v2.2.2 // indirect
 	github.com/gofiber/utils/v2 v2.7.0 // indirect
 	github.com/google/uuid v1.6.0 // indirect
 	github.com/klauspost/compress v1.21.0 // indirect
