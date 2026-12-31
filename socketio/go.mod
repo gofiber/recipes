@@ -3,14 +3,14 @@ module main
 go 1.27.0
 
 require (
-	github.com/gofiber/contrib/v3/socketio v1.3.16
-	github.com/gofiber/contrib/v3/websocket v1.3.4
+	github.com/gofiber/contrib/v3/socketio v1.3.17
+	github.com/gofiber/contrib/v3/websocket v1.3.5
 	github.com/gofiber/fiber/v3 v3.8.0
 )
 
 require (
 	github.com/fasthttp/websocket v1.5.12 // indirect
-	github.com/gofiber/schema v1.11.5 // indirect
+	github.com/gofiber/schema v1.11.6 // indirect
 	github.com/gofiber/utils/v2 v2.8.0 // indirect
 	github.com/google/uuid v1.6.0 // indirect
 	github.com/klauspost/compress v1.21.0 // indirect
