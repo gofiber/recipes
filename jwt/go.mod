@@ -3,7 +3,7 @@ module api-fiber-gorm
 go 1.27.0
 
 require (
-	github.com/gofiber/contrib/v3/jwt v1.2.16
+	github.com/gofiber/contrib/v3/jwt v1.2.17
 	github.com/gofiber/fiber/v3 v3.8.0
 	github.com/golang-jwt/jwt/v5 v5.4.0
 	github.com/joho/godotenv v1.5.1
@@ -13,7 +13,7 @@ require (
 
 require (
 	github.com/MicahParks/keyfunc/v2 v2.1.0 // indirect
-	github.com/gofiber/schema v1.11.5 // indirect
+	github.com/gofiber/schema v1.11.6 // indirect
 	github.com/gofiber/utils/v2 v2.8.0 // indirect
 	github.com/google/uuid v1.6.0 // indirect
 	github.com/jackc/pgpassfile v1.0.0 // indirect
