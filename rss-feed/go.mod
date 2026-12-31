@@ -9,7 +9,7 @@ require (
 
 require (
 	github.com/cbroglie/mustache v1.4.2 // indirect
-	github.com/gofiber/schema v1.11.5 // indirect
+	github.com/gofiber/schema v1.11.6 // indirect
 	github.com/gofiber/template/v2 v2.2.2 // indirect
 	github.com/gofiber/utils/v2 v2.8.0 // indirect
 	github.com/google/uuid v1.6.0 // indirect
