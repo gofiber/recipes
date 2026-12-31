@@ -3,7 +3,7 @@ module github.com/gofiber/recipes/prometheus
 go 1.27.0
 
 require (
-	github.com/gofiber/contrib/v3/prometheus v0.1.10
+	github.com/gofiber/contrib/v3/prometheus v0.1.11
 	github.com/gofiber/fiber/v3 v3.8.0
 	github.com/prometheus/client_golang v1.25.0
 	github.com/stretchr/testify v1.12.1
@@ -12,7 +12,7 @@ require (
 require (
 	github.com/beorn7/perks v1.0.1 // indirect
 	github.com/cespare/xxhash/v2 v2.3.0 // indirect
-	github.com/gofiber/schema v1.11.5 // indirect
+	github.com/gofiber/schema v1.11.6 // indirect
 	github.com/gofiber/utils/v2 v2.8.0 // indirect
 	github.com/google/uuid v1.6.0 // indirect
 	github.com/klauspost/compress v1.21.0 // indirect
