@@ -4,13 +4,13 @@ go 1.27.0
 
 require (
 	github.com/getsentry/sentry-go v0.50.1
-	github.com/gofiber/contrib/v3/sentry v1.1.23
+	github.com/gofiber/contrib/v3/sentry v1.1.24
 	github.com/gofiber/fiber/v3 v3.8.0
 	github.com/stretchr/testify v1.12.1
 )
 
 require (
-	github.com/gofiber/schema v1.11.5 // indirect
+	github.com/gofiber/schema v1.11.6 // indirect
 	github.com/gofiber/utils/v2 v2.8.0 // indirect
 	github.com/google/uuid v1.6.0 // indirect
 	github.com/klauspost/compress v1.21.0 // indirect
