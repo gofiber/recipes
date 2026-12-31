@@ -4,8 +4,8 @@ github.com/fxamacker/cbor/v2 v2.10.0 h1:HVF3T5vYwLqO81ebPirWEPNv2SMrUMD3HLnKgEr6
 github.com/fxamacker/cbor/v2 v2.10.0/go.mod h1:uSwlToFuT9BZAKRxxVm3qQC8DR4tlWl7D6pf20iRYH4=
 github.com/gofiber/fiber/v3 v3.8.0 h1:yzYnmhu7/aOzVTjFuVwd5F7zx8Wgbp5oI7iPEIRMq+M=
 github.com/gofiber/fiber/v3 v3.8.0/go.mod h1:JTJy+LkEI+vMWcys5zjLJPyfmgQ4ykVVcPpbMNIg+OY=
-github.com/gofiber/schema v1.11.5 h1:HhPbIAA17BGANkvOpeEAjcbQCId2mxkx82NMFYVBMFs=
-github.com/gofiber/schema v1.11.5/go.mod h1:0BmodTM4V2EGMDwp3O/Ab8GNVYhhLkqb5vV2Mrn2ksw=
+github.com/gofiber/schema v1.11.6 h1:uDlj5+xe8IlSoqaYeoIFOrQixyuQuqtBimbKjmsBgGw=
+github.com/gofiber/schema v1.11.6/go.mod h1:7E+tnyZIvAd+mD7TwSpM560pnyEOMDRVczaV1wWmcyY=
 github.com/gofiber/template/django/v4 v4.0.18 h1:KbyecmZ2mELyrwHZt3F9kO6xcd3X7LVQXylJL3ezfLs=
 github.com/gofiber/template/django/v4 v4.0.18/go.mod h1:NkBNkzkFnLKiDAIOyzRYONEFqfdasQHJ4hx4zQPu2vM=
 github.com/gofiber/template/v2 v2.2.2 h1:VOVtM15UA7mPGKAO2GwTrtBDYCKSuKo0JcEG5vBvNlA=
