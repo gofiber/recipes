@@ -16,8 +16,8 @@ github.com/go-viper/mapstructure/v2 v2.6.0 h1:UMNJPL8AWYJALWOsrdHf90VZIHi0WB1ICF
 github.com/go-viper/mapstructure/v2 v2.6.0/go.mod h1:oJDH3BJKyqBA2TXFhDsKDGDTlndYOZ6rGS0BRZIxGhM=
 github.com/goccy/go-yaml v1.19.2 h1:PmFC1S6h8ljIz6gMRBopkjP1TVT7xuwrButHID66PoM=
 github.com/goccy/go-yaml v1.19.2/go.mod h1:XBurs7gK8ATbW4ZPGKgcbrY1Br56PdM69F7LkFRi1kA=
-github.com/gofiber/contrib/v3/websocket v1.3.4 h1:FobB5cKKy5neKsvHvW53hrkdYnMLcMlIZTpzDMwZM4I=
-github.com/gofiber/contrib/v3/websocket v1.3.4/go.mod h1:YTVpPIkjTygq1NL/uKl6Hy2IL2mG1FEbN1Uu2YbVqsI=
+github.com/gofiber/contrib/v3/websocket v1.3.5 h1:SjkXRmmUz3nTEnS2oZXtbdiQK1JnUWRrihSb6BU0CxU=
+github.com/gofiber/contrib/v3/websocket v1.3.5/go.mod h1:w54QV711vrHMDTHDR0BNoSVgENXiATFc61wdX/Ca5fk=
 github.com/gofiber/fiber/v3 v3.8.0 h1:yzYnmhu7/aOzVTjFuVwd5F7zx8Wgbp5oI7iPEIRMq+M=
 github.com/gofiber/fiber/v3 v3.8.0/go.mod h1:JTJy+LkEI+vMWcys5zjLJPyfmgQ4ykVVcPpbMNIg+OY=
 github.com/gofiber/schema v1.11.5 h1:HhPbIAA17BGANkvOpeEAjcbQCId2mxkx82NMFYVBMFs=
