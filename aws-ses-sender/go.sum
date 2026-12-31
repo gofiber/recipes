@@ -26,8 +26,8 @@ github.com/aws/aws-sdk-go-v2/service/ssooidc v1.46.6 h1:45VDBRqyflglE2mVWEjF2LMS
 github.com/aws/aws-sdk-go-v2/service/ssooidc v1.46.6/go.mod h1:SAPMAWo3fp007ghVs77cx9vMc8CckrZaLQrtJNoE85U=
 github.com/aws/aws-sdk-go-v2/service/sts v1.57.6 h1:5BvpzNC/NU87wPJI2/ndDr5Knm3tdVQD66KjwIE8OSM=
 github.com/aws/aws-sdk-go-v2/service/sts v1.57.6/go.mod h1:WhRWilQPE3hBn+GtsSCBCzwZiLDvHcV8WmSt69KOs0M=
-github.com/aws/smithy-go v1.33.1 h1:7t53nRpRjJkUFvniULucl3/lo8y4YzUtge8NNShFFy0=
-github.com/aws/smithy-go v1.33.1/go.mod h1:ETKfyR6YQKD5kMM7NCLBFaL1TuQ+X9hLTHdy8IM7JTg=
+github.com/aws/smithy-go v1.34.0 h1:T3Bh5AO/3D1MplDoBds3HW+80XE1NiTfQC/0Xn5diCo=
+github.com/aws/smithy-go v1.34.0/go.mod h1:ETKfyR6YQKD5kMM7NCLBFaL1TuQ+X9hLTHdy8IM7JTg=
 github.com/davecgh/go-spew v1.1.0/go.mod h1:J7Y8YcW2NihsgmVo/mv3lAwl/skON4iLHjSsI+c5H38=
 github.com/davecgh/go-spew v1.1.1/go.mod h1:J7Y8YcW2NihsgmVo/mv3lAwl/skON4iLHjSsI+c5H38=
 github.com/fxamacker/cbor/v2 v2.10.0 h1:HVF3T5vYwLqO81ebPirWEPNv2SMrUMD3HLnKgEr6uWE=
